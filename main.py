@@ -17,3 +17,11 @@ for temp in temperature:
     print("Temperature:", temp)
     print("Fan Speed:", fanspeed)
 
+
+while True:
+    print(" Checking Temperature...")
+
+    fanspeed = calculate_fan_speed(temp)
+
+    print("Temperature:", temp)
+    print("Fan Speed:", fanspeed)
